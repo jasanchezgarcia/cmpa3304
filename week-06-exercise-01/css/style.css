@@ -91,8 +91,8 @@ code {
 
 .nav-simple a {
   display: block;
-  padding: 8px 16px;
-  color: #0066CC;
+  padding: 10px px;
+  color: #684c43;
   text-decoration: none;
   background-color: #fafafa;
   border: 1px solid rgba(0, 0, 0, 0.25);
@@ -147,15 +147,37 @@ code {
   margin-top: 80px;
 }
 
-.nav-custom {}
+.nav-custom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5e9df;
+  border: 3px dotted #d8b8aa;
+  border-radius: 18px;
+}
 
-.nav-custom ul {}
+.nav-custom ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
 
-.nav-custom li {}
+.nav-custom li {
+  margin-bottom: 0;
+}
 
-.nav-custom a {}
+.nav-custom a {
+  display: block;
+  padding: 10px 25px;
+  color: #684c43;
+  transition: background-color 0.3s case, color 0.3s ease;
+}
 
-.nav-custom a:hover {}
+.nav-custom a:hover {
+  background-color: #c99e91;
+  color: #ffffff
+}
 
 @media (width >=480px) {}
 
