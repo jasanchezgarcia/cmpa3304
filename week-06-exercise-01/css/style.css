@@ -151,8 +151,8 @@ code {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #f5e9df;
-  border: 3px dotted #d8b8aa;
+  background-color: #df8942;
+  border: 3px dotted #361608;
   border-radius: 18px;
 }
 
@@ -170,13 +170,13 @@ code {
 .nav-custom a {
   display: block;
   padding: 10px 25px;
-  color: #684c43;
+  color: #503830;
   transition: background-color 0.3s case, color 0.3s ease;
 }
 
 .nav-custom a:hover {
-  background-color: #c99e91;
-  color: #ffffff
+  background-color: #e5a18c;
+  color: #e79393
 }
 
 @media (width >=480px) {}
