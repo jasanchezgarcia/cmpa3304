@@ -77,6 +77,10 @@ code {
   left: 32px;
   top: 32px;
   width: 200px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+  border: 3px dotted;
+  border-color: #503830;
 }
 
 .nav-simple ul {
@@ -92,16 +96,16 @@ code {
 .nav-simple a {
   display: block;
   padding: 10px px;
-  color: #684c43;
+  color: #eb5c19;
   text-decoration: none;
-  background-color: #fafafa;
-  border: 1px solid rgba(0, 0, 0, 0.25);
+  background-color: #eef8b6;
+  border: 1px dotted rgb(250, 181, 78);
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .nav-simple a:hover {
-  background-color: #0066CC;
-  color: #ffffff;
+  background-color: #f1aec2;
+  color: #850808;
 }
 
 .nav-simple+main {
@@ -113,10 +117,11 @@ code {
   top: 0;
   left: 0;
   right: 0;
-  background-color: #333333;
-  padding: 0 32px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #c0fcb8;
+  padding: 10px 32px;
+  box-shadow: 0 2px 4px rgba(170, 202, 173, 0.733);
   z-index: 1000;
+  font-family: 'Times New Roman', Times, serif;
 }
 
 .nav-horizontal ul {
@@ -134,13 +139,13 @@ code {
 .nav-horizontal a {
   display: block;
   padding: 16px 0;
-  color: #ffffff;
+  color: #b4fcb4;
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .nav-horizontal a:hover {
-  color: #0066CC;
+  color: #11612c;
 }
 
 .nav-horizontal+main {
@@ -175,7 +180,7 @@ code {
 }
 
 .nav-custom a:hover {
-  background-color: #e5a18c;
+  background-color: #f5bdac;
   color: #e79393
 }
 
