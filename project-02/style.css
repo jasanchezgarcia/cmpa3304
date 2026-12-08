@@ -16,5 +16,68 @@ h2 {
 }
 
 p {
-    
+    max-width: 800px;
+    text-align: center;
+    color: #5C4033;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px auto;
+}
+
+.professional-headshot {
+    display: block;
+    height: 400px;
+    width: 240px;
+    border-radius: 15px;
+    margin: 0 auto;
+}
+
+.welcome {
+    text-align: center;
+    padding: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #a17b69;
+    color: rgb(151, 206, 223);
+    padding: 12px 25px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: rgb(151, 206, 223);
+    color: #574238;
+}
+
+hr {
+    background-color: #3a2c26;
+    height: 3px;
+    width: 90%;
+    margin: 30px;
+}
+
+footer {
+    text-align: center;
+}
+
+footer a {
+    display: inline-block;
+    background-color: #a17b69;
+    color: rgb(151, 206, 223);
+    padding: 12px 25px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+footer a:hover {
+    background-color: rgb(151, 206, 223);
+    color: #574238;
 }
