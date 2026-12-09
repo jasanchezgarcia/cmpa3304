@@ -29,6 +29,7 @@ p {
     width: 240px;
     border-radius: 15px;
     margin: 0 auto;
+    border: 2px solid #3a2c26;
 }
 
 .welcome {
@@ -47,7 +48,7 @@ nav a {
     display: inline-block;
     background-color: #a17b69;
     color: rgb(151, 206, 223);
-    padding: 12px 25px;
+    padding: 12px 20px;
     border-radius: 10px;
     transition: background-color 0.3s;
 }
@@ -60,8 +61,46 @@ nav a:hover {
 hr {
     background-color: #3a2c26;
     height: 3px;
-    width: 90%;
-    margin: 30px;
+    width: 95%;
+    margin: 10px;
+    align-items: center;
+}
+
+.profile-picture {
+    display: block;
+    height: 400px;
+    width: 240px;
+    border-radius: 15px;
+    margin: 0 auto;
+    border: 2px solid #3a2c26;
+}
+
+.collection-grid {
+    margin: 45px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.collection-card {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 300px;
+    padding: 10px;
+    background-color: rgb(206, 225, 230);
+    border: 2px solid #3a2c26;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 800px;
+    line-height: 1.5;
+}
+
+.collection-card img {
+    height: auto;
+    display: block;
+    width: 100%;
+    border: 2px solid #3a2c26;
+    border-radius: 10px;
 }
 
 footer {
@@ -77,7 +116,20 @@ footer a {
     transition: background-color 0.3s;
 }
 
+
 footer a:hover {
     background-color: rgb(151, 206, 223);
     color: #574238;
+}
+
+@media (width >=480px) {
+    .collection-card{
+        flex-basis: 45%;
+    }
+}
+
+@media (width >= 1024px) {
+    .collection-card {
+        flex-basis: 30%;
+    }
 }
